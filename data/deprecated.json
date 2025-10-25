@@ -12,10 +12,6 @@
     "replace": {"access": "customers"}
   },
   {
-    "old": {"access": "public"},
-    "replace": {"access": "yes"}
-  },
-  {
     "old": {"aerodrome": "military"},
     "replace": {"military": "airfield"}
   },
